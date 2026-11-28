@@ -18,5 +18,5 @@ services:
     ports:
       - "${ADMINER_PORT}:8080"
 
-  volumes:
-    data:
+volumes:
+  data:
