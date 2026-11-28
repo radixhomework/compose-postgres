@@ -6,7 +6,7 @@ services:
     ports:
       - "${PG_PORT}:5432"
     volumes:
-      - postgres-data:/var/lib/postgresql
+      - data:/var/lib/postgresql
     environment:
       POSTGRES_USER: ${PG_USER}
       POSTGRES_PASSWORD: ${PG_PASSWORD}
@@ -19,4 +19,4 @@ services:
       - "${ADMINER_PORT}:8080"
 
   volumes:
-    postgres-data:
+    data:
